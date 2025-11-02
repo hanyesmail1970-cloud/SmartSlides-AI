@@ -1,0 +1,5 @@
+{
+  "name": "SmartSlides AI",
+  "description": "An application that uses AI to convert PDF files or text descriptions into editable presentations, which can then be exported as PPTX or PDF files.",
+  "requestFramePermissions": []
+}
